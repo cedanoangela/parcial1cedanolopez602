@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>FORMULARIOS-CEDANO LOPEZ 602</title>
+</head>
+<body>
+
+<h2>FORMULARIOS</h2>
+<h4>ANGELA CEDANO-602</h4>
+<p>LOS FORMULARIOS SON CAMPOS QUE PERMITEN EL INGRESO DE DATOS A LA PAGINA, ESTO PERMITE LA INTERACCION CON EL USUARIO.</p>
+
+<hr>
+<form method="GET">
+	<label>NOMBRE:</label>
+	<input type="TEXT" name="NOMBRE" placeholder="NOMBRE COMPLETO" size="50"required>
+	<br>
+	<label>CORREO ELECTRONICO:</label>
+	<input type="EMAIL" name="CORREO" placeholder="ESCRIBE TU CORREO"required size="43">
+
+	<br>
+
+	<label>CONTRASEÑA</label>
+	<input type="PASSWORD" name="CLAVE" placeholder="MINIMO 8 CARACTERES" minlength="8">
+	<br>
+	<label>FECHA DE NACIMIENTO:</label>
+	<input type="DATE" name="FECHA" required>
+	<br>
+	<label>NACIONALIDAD</label>
+	<select>
+		<option SELECTED disabled>SELECCIONA PAIS</option>
+		<option>MEXICO</option>
+		<option>JAPON</option>
+		<option>ISRAEL</option>
+		<option>PERU</option>
+		<option>CHINA</option>
+		<option>BRASIL</option>
+		<option>RUSIA</option>
+		<option>IRAN</option>
+		<option>PANAMA</option>
+		<option>REINO UNIDO</option>
+	</select>
+	<br>
+	<label>SELECCIONA TUS PASATIEMPOS</label>
+	<input type="CHECKBOX" name="">LEER <br>
+	<input type="CHECKBOX" name="">ESCUCHAR MUSICA <br>
+	<input type="CHECKBOX" name="">ESCRIBIR <br>
+	<input type="CHECKBOX" name="">PINTAR <br>
+	<input type="CHECKBOX" name="">JUGAR ROBLOX <br>
+
+
+	<label>GENERO:</label>
+	HOMBRE <input type="RADIO" name="GENERO"> 
+	MUJER <input type="RADIO" name="GENERO">
+	PREFIERO NO DECIRLO <input type="RADIO" name="GENERO">
+
+
+	<br>
+	<label>SUBE TU FOTO:</label>
+	<input type="FILE" name="ARCHIVO">
+	<br>
+	<label>ESCRIBE UN MENSAJE</label>
+	<br>
+	<textarea required placeholder="ESCRIBE UN MENSAJE"></textarea>
+
+
+	<br>
+	<br>
+	<input type="SUBMIT" name="BOTON" value="CONTACTA AL 602">
+
+	<input type="RESET" name="LIMPIAR">
+</form>
+
+<br>
+<a href="../index.html">VOLVER AL INICIO</a>
+
+
+</body>
+</html>
